@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos Esenciales para SEO --><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página: Incluye la palabra clave principal --><title>Cortinas Perfectas: Guía Completa para Elegir y Comprar Online</title>
+    <!-- Meta Descripción optimizada: Atrae clics en los resultados de búsqueda --><meta name="description" content="Guía definitiva para elegir y comprar cortinas online (Blackout, Roller, Sunscreen). Descubre cómo medir, qué materiales elegir y las tendencias de diseño actuales. ¡Encuentra tus cortinas ideales!">
+    <!-- Palabras clave (Aunque menos relevantes, son útiles para la referencia) --><meta name="keywords" content="cortinas, comprar cortinas online, cortinas blackout, cortinas roller, cortinas sunscreen, diseño de interiores, decoración, ahorro energético, privacidad">
+    
+    <!-- Incluir Tailwind CSS para un diseño moderno y rápido --><script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuración de Tailwind para usar una fuente limpia --><style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcfc; /* Un blanco aún más puro */
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif; /* Una fuente más elegante para títulos */
+        }
+        /* Estilo para las secciones de contenido */
+        .content-section {
+            background-color: #ffffff;
+            padding: 2.5rem; /* P-10 */
+            border-radius: 1rem; /* Rounded-xl */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025); /* Shadow-lg */
+            margin-bottom: 2.5rem; /* Mb-10 */
+            transition: all 0.3s ease-in-out;
+        }
+        .content-section:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Shadow-xl */
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Encabezado Fijo y Navegación Principal --><header class="sticky top-0 z-50 bg-white shadow-md border-b-4 border-indigo-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-gray-900 tracking-tight flex items-center">
+                <span class="text-indigo-600 mr-2">✦</span> Cortinas Perfectas
+            </a>
+
+            <!-- Botón CTA Principal (visible siempre) --><a id="mainCTABtn" 
+               class="px-5 py-2.5 bg-indigo-600 text-white font-semibold rounded-full shadow-lg  transition duration-300 ease-in-out transform hidden md:block"
+               aria-label="Explorar Modelos y Comprar Cortinas">
+                Explorar
+            </a>
+
+            <!-- Mobile Menu Button (Hamburger) --><button id="mobileMenuButton" class="md:hidden text-gray-600 hover:text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-md p-2">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu (oculto por defecto) --><div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg py-3">
+            <nav class="flex flex-col items-center space-y-3">
+                <a href="#tipos" class="text-gray-700 hover:text-indigo-600 font-medium transition duration-200 py-1">Tipos de Cortinas</a>
+                <a href="#medicion" class="text-gray-700 hover:text-indigo-600 font-medium transition duration-200 py-1">Cómo Medir</a>
+                <a href="#materiales" class="text-gray-700 hover:text-indigo-600 font-medium transition duration-200 py-1">Materiales</a>
+                <a href="#tendencias" class="text-gray-700 hover:text-indigo-600 font-medium transition duration-200 py-1">Tendencias</a>
+                <a href="#conclusion" class="text-gray-700 hover:text-indigo-600 font-medium transition duration-200 py-1">Conclusión</a>
+                <a href="URL_A_TU_SECCION_DE_COMPRA_O_PRODUCTOS" 
+                   class="w-max px-6 py-2.5 bg-indigo-600 text-white font-semibold rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 ease-in-out transform hover:scale-105 mt-3"
+                   role="button"
+                   aria-label="Ir a la Tienda de Cortinas">
+                    Comprar Cortinas
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenedor Principal de la Guía --><main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        
+        <!-- Sección de Título e Introducción --><section id="inicio" class="mb-16 text-center">
+            <!-- H1: El título más importante de la página --><h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+                Cortinas Perfectas: Tu Guía Definitiva Online
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 border-l-4 border-indigo-500 pl-4 inline-block italic">
+                Más Que Simple Decoración: Funcionalidad y Estilo en Cada Ventana
+            </p>
+            
+            <div class="space-y-6 text-lg text-gray-700 text-left max-w-2xl mx-auto">
+                <p>Las cortinas representan mucho más que un simple accesorio decorativo en tu hogar. Son elementos funcionales que determinan la atmósfera de cada ambiente, regulan la temperatura interior, protegen tu privacidad y contribuyen significativamente al ahorro energético de tu casa. En un mercado donde las opciones parecen infinitas, entender qué tipo de cortina necesitás puede marcar la diferencia entre una compra satisfactoria y un gasto innecesario.</p>
+                <p>La industria textil ha evolucionado enormemente en los últimos años, incorporando tecnologías que mejoran tanto la durabilidad como la funcionalidad de las telas. Desde tejidos que repelen el polvo hasta materiales que resisten la decoloración solar, las opciones modernas ofrecen soluciones específicas para cada desafío doméstico. Esta guía te ayudará a navegar el mundo de las cortinas con confianza, entendiendo qué características buscar según tus necesidades particulares.</p>
+            </div>
+        </section>
+
+        <!-- Tipos de Cortinas (H2: Bloque principal de contenido) --><section id="tipos" class="mb-20">
+            <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-12 border-b-2 border-indigo-200 pb-4 text-center">
+                Tipos de Cortinas: Encontrá La Opción Perfecta
+            </h2>
+
+            <!-- Blackout (H3: Subtema importante) --><div class="content-section flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-semibold text-indigo-700 mb-4">
+                        Cortinas Blackout: Control Total de la Luz
+                    </h3>
+                    <p class="mb-4 text-gray-700 leading-relaxed">Las cortinas blackout representan la solución definitiva cuando necesitás oscuridad completa. Su tejido especialmente diseñado bloquea hasta el 99% de la luz exterior, creando el ambiente ideal para un descanso profundo. Estas cortinas resultan especialmente valiosas en dormitorios donde el sueño de calidad es prioritario, en salas de cine en casa, o en espacios donde trabajás con pantallas y necesitás eliminar reflejos molestos.</p>
+                    <p class="text-gray-700 leading-relaxed">Más allá de su capacidad para oscurecer, estas cortinas ofrecen beneficios adicionales significativos. Su tejido denso actúa como barrera térmica, manteniendo el calor durante el invierno y bloqueando el calor excesivo en verano. También proporcionan un excelente aislamiento acústico, reduciendo el ruido exterior considerablemente. Para familias con niños pequeños o personas que trabajan en turnos nocturnos, las cortinas blackout se convierten en aliadas indispensables para mantener rutinas de sueño saludables.</p>
+                    <a class="mt-6 inline-flex items-center px-6 py-2 bg-indigo-500 text-white font-medium rounded-full transition duration-300">
+                        Cortinas Blackout
+                    </a>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,blackout,curtains,bedroom,dark,elegant,interior,design" alt="Cortinas Blackout para dormitorio oscuro y elegante" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                </div>
+            </div>
+
+            <!-- Roller (H3: Subtema importante) --><div class="content-section flex flex-col md:flex-row-reverse items-center gap-8">
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-semibold text-indigo-700 mb-4">
+                        Cortinas Roller: Minimalismo y Funcionalidad
+                    </h3>
+                    <p class="mb-4 text-gray-700 leading-relaxed">El sistema roller ha revolucionado la manera en que pensamos sobre el control de ventanas. Su mecanismo simple permite ajustar la altura de la cortina con precisión milimétrica, ofreciendo control exacto sobre cuánta luz ingresa. Este tipo de cortina se integra perfectamente en espacios modernos donde el minimalismo y las líneas limpias dominan la estética.</p>
+                    <p class="text-gray-700 leading-relaxed">La versatilidad de las cortinas roller las hace apropiadas para prácticamente cualquier ambiente. En oficinas hogareñas, permiten trabajar sin reflejos molestos en la pantalla. En cocinas, su fácil limpieza y resistencia a la humedad las convierte en la opción más práctica. Su instalación compacta las hace ideales incluso para ventanas pequeñas o espacios reducidos donde cortinas tradicionales resultarían abrumadoras visualmente.</p>
+                    <a class="mt-6 inline-flex items-center px-6 py-2 bg-indigo-500 text-white font-medium rounded-full transition duration-300">
+                        Cortinas Roller
+                    </a>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,roller,blinds,living,room,bright,clean,interior,design" alt="Cortinas Roller minimalistas en sala de estar luminosa" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                </div>
+            </div>
+
+            <!-- Sunscreen (H3: Subtema importante) --><div class="content-section flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <h3 class="text-3xl font-semibold text-indigo-700 mb-4">
+                        Cortinas Sunscreen: La Ventana Al Exterior Sin Comprometer Tu Comodidad
+                    </h3>
+                    <p class="mb-4 text-gray-700 leading-relaxed">Las cortinas sunscreen representan el equilibrio perfecto entre visibilidad y protección. Su tejido técnico permite mirar hacia afuera manteniendo la privacidad hacia adentro durante el día. Filtran los rayos UV dañinos que pueden decolorar tus muebles y pisos, mientras permiten el paso de luz natural difusa que ilumina tus espacios sin generar deslumbramiento.</p>
+                    <p class="text-gray-700 leading-relaxed">Este tipo de cortina resulta particularmente beneficioso en ambientes donde pasás muchas horas durante el día, como livingcomedor o espacios de trabajo. Protegen tu piel de la exposición solar indirecta prolongada sin crear la sensación de estar encerrado. Para propiedades con vistas panorámicas o aquellas ubicadas en pisos altos, las cortinas sunscreen permiten disfrutar del paisaje sin sacrificar confort térmico.</p>
+                    <a class="mt-6 inline-flex items-center px-6 py-2 bg-indigo-500 text-white font-medium rounded-full transition duration-300">
+                        Cortinas Sunscreen
+                    </a>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,sunscreen,blinds,office,view,cityscape,daylight,interior,design" alt="Cortinas Sunscreen en oficina con vista a la ciudad" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Medición (H2) --><section id="medicion" class="mb-20">
+            <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 border-b-2 border-indigo-200 pb-4 text-center">
+                Cómo Medir Correctamente Tus Ventanas
+            </h2>
+            <p class="mb-6 text-gray-700 leading-relaxed">Tomar medidas precisas constituye el factor más importante para garantizar que tus cortinas luzcan profesionales. Un error de pocos centímetros puede resultar en cortinas que no cubren completamente la ventana o que, por el contrario, arrastran excesivamente en el piso. El proceso requiere atención al detalle y las herramientas correctas.</p>
+            <div class="content-section">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="md:w-1/2 order-2 md:order-1">
+                        <h4 class="text-2xl font-semibold mb-3 text-indigo-700">Consejos Clave de Medición:</h4>
+                        <ul class="list-disc list-inside space-y-2 ml-4 text-gray-700 leading-relaxed">
+                            <li>Necesitarás un metro de carpintero o cinta métrica metálica, un lápiz y papel para anotar. Medí siempre en centímetros para mayor precisión.</li>
+                            <li>Para cortinas que irán **dentro del marco**, medí el ancho en tres puntos diferentes (arriba, medio y abajo) y utilizá la medida más pequeña.</li>
+                            <li>Para cortinas que cubrirán todo el vano, extendé las medidas al menos **15 centímetros a cada lado** del marco para garantizar cobertura completa.</li>
+                            <li>Para cortinas que van hasta el piso, medí desde donde irá instalado el riel hasta aproximadamente un centímetro del piso.</li>
+                            <li>Para un efecto dramático ("pooling"), podés agregar 10-15 centímetros adicionales para que la tela forme un pequeño pliegue en el suelo.</li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 order-1 md:order-2 flex justify-center">
+                        <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,measuring,window,tape,measure,accurate,home,improvement" alt="Persona midiendo una ventana con cinta métrica" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Materiales (H2) --><section id="materiales" class="mb-20">
+            <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-12 border-b-2 border-indigo-200 pb-4 text-center">
+                Materiales y Texturas: Opciones Disponibles
+            </h2>
+            
+            <!-- Telas Naturales vs Sintéticas (H3) --><div class="content-section">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+                    <div class="md:w-1/2">
+                        <h3 class="text-3xl font-semibold text-indigo-700 mb-4">
+                            Telas Naturales Versus Sintéticas
+                        </h3>
+                        <p class="mb-4 text-gray-700 leading-relaxed">Las fibras naturales como el lino, algodón o seda ofrecen una caída elegante y textura única que muchos prefieren. El lino aporta una estética relajada y casual, perfecta para espacios bohemios o costeros. Sin embargo, estas telas requieren mayor cuidado en el mantenimiento y pueden decolorarse con exposición solar prolongada.</p>
+                        <p class="text-gray-700 leading-relaxed">Los materiales sintéticos modernos, especialmente el poliéster de alta calidad, ofrecen **durabilidad superior y facilidad de mantenimiento**. Resisten mejor la decoloración, repelen el polvo con mayor eficacia y muchos incluyen tratamientos que facilitan su limpieza. Para hogares con mascotas, niños pequeños o altos niveles de humedad, las telas sintéticas representan frecuentemente la opción más práctica.</p>
+                        <a class="mt-6 inline-flex items-center px-6 py-2 bg-indigo-500 text-white font-medium rounded-full transition duration-300">
+                        Telas y Materiales
+                        </a>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center">
+                        <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,fabric,samples,linen,cotton,polyester,textures,textile,materials" alt="Muestras de telas de cortina con texturas variadas" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consideraciones Especiales (H3) --><div class="content-section mt-10">
+                <h3 class="text-3xl font-semibold text-indigo-700 mb-4 text-center md:text-left">
+                    Consideraciones Especiales Para Diferentes Ambientes
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8 text-gray-700 leading-relaxed">
+                    <div>
+                        <p class="mb-4">Cada habitación de tu casa presenta desafíos únicos que deben considerarse al elegir telas:</p>
+                        <ul class="list-disc list-inside space-y-2 ml-4">
+                            <li>**Baños y Cocinas:** Necesitan materiales resistentes a la humedad y a los cambios de temperatura, idealmente con tratamientos antimicóticos.</li>
+                            <li>**Dormitorios Infantiles:** Priorizar telas hipoalergénicas y de fácil limpieza.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="list-disc list-inside space-y-2 ml-4">
+                            <li>**Ambientes con Mascotas:** Elegir telas resistentes a enganches y que no muestren pelo adherido.</li>
+                            <li>**Comedores y Formales:** Se benefician de telas con cuerpo y caída elegante que mantengan su forma.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tendencias (H2) --><section id="tendencias" class="mb-20">
+            <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-12 border-b-2 border-indigo-200 pb-4 text-center">
+                Tendencias Actuales en Diseño de Cortinas
+            </h2>
+            <div class="content-section">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="md:w-1/2">
+                        <p class="mb-4 text-gray-700 leading-relaxed">El diseño de cortinas contemporáneo abraza la **simplicidad sofisticada**. Los tonos neutros dominan las paletas, con beiges, grises suaves y blancos naturales liderando las preferencias. Estos colores versátiles permiten cambiar otros elementos decorativos sin necesidad de reemplazar las cortinas, representando una inversión a largo plazo más inteligente.</p>
+                        <p class="mb-4 text-gray-700 leading-relaxed">Las **texturas toman protagonismo** donde antes reinaban los patrones. Telas con ligeras variaciones en el tejido, acabados mate versus brillante en la misma tela, o mezclas sutiles de fibras crean interés visual sin resultar abrumadoras. Esta tendencia hacia la sutileza refleja un movimiento general hacia interiores más calmos y menos recargados visualmente.</p>
+                        <p class="text-gray-700 leading-relaxed">La **sustentabilidad** también influye las elecciones actuales. Consumidores informados buscan telas producidas con métodos ecológicos, fibras recicladas o procesos de teñido de bajo impacto ambiental. Muchos fabricantes responden incorporando certificaciones ambientales y transparencia en sus procesos productivos.</p>
+                        <a class="mt-6 inline-flex items-center px-6 py-2 bg-indigo-500 text-white font-medium rounded-full transition duration-300">
+                            Galería de Tendencias
+                        </a>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center">
+                        <img src="https://image.pollinations.ai/prompt/minimalist,sleek,modern,curtain,trends,neutral,colors,textured,fabrics,sustainable,design" alt="Cortinas de colores neutros con textura y diseño sostenible" class="rounded-lg shadow-md max-w-full h-auto object-cover md:max-w-xs lg:max-w-sm">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusión (H2) --><section id="conclusion" class=" pt-8 border-t border-gray-100">
+            <h2 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-12 border-b-2 border-indigo-200 pb-4 text-center">
+                Conclusión: Invertí Inteligentemente en Tus Espacios
+            </h2>
+            <div class="bg-indigo-50 p-8 rounded-xl shadow-inner text-lg text-gray-700 text-center">
+                <p class="mb-6 leading-relaxed">Elegir cortinas adecuadas requiere balancear estética, funcionalidad y presupuesto. No se trata simplemente de encontrar algo bonito, sino de seleccionar soluciones que mejoren genuinamente tu calidad de vida diaria. Cortinas bien elegidas transforman espacios ordinarios en ambientes confortables y personales que reflejan tu estilo único.</p>
+                
+                <!-- Uso de texto SEO optimizado para enlace interno y un CTA final fuerte --><p class="font-semibold mb-8 leading-relaxed">El proceso de compra online facilita comparar opciones, investigar materiales y tomar decisiones informadas sin presiones de venta. Invertí tiempo en entender tus necesidades reales, medí cuidadosamente, y elegí calidad sobre cantidad. Si estás listo para dar el siguiente paso y quieres ver nuestra amplia selección, visita nuestra <a href="https://comprarcortinasonline.com.ar/" class="text-indigo-600 hover:text-indigo-800 underline font-extrabold transition duration-150">tienda de cortinas</a> roller, blackout y sunscreen y haz que cada peso invertido valga la pena en confort y satisfacción diaria.</p>
+
+                <a class="inline-flex items-center px-10 py-4 bg-indigo-600 text-white text-xl font-semibold rounded-full shadow-2xl transition duration-300 ease-in-out transform group"
+                   aria-label="Ir a la Tienda de Cortinas Ahora">
+                    Cortinas Ahora
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página Minimalista --><footer class="bg-gray-900 text-white mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-center text-sm">
+            <p>&copy; 2025 Cortinas Perfectas. Todos los derechos reservados.</p>
+            <div class="mt-4 space-x-6">
+                <a href="#" class="hover:text-indigo-400 transition duration-150">Aviso Legal</a>
+                <a href="#" class="hover:text-indigo-400 transition duration-150">Política de Privacidad</a>
+                <a href="#" class="hover:text-indigo-400 transition duration-150">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para el menú móvil --><script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobileMenuButton');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu if open after clicking a link
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+            
+            console.log('Página de guía de cortinas cargada y lista para interacciones.');
+        });
+    </script>
+</body>
+</html>
